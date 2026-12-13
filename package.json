@@ -1,0 +1,16 @@
+{
+  "name": "database-layer-migrations",
+  "version": "1.0.0",
+  "description": "Express API with SQLite migrations, parameterized queries, and seed data",
+  "main": "server.js",
+  "scripts": {
+    "migrate": "node scripts/migrate.js",
+    "seed": "node scripts/seed.js",
+    "start": "node server.js",
+    "setup": "npm run migrate && npm run seed"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "express": "^4.21.2"
+  }
+}
